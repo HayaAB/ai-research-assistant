@@ -1,4 +1,3 @@
-
 # AI-Powered Research Assistant
 
 ## Project Overview
